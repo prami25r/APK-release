@@ -1,0 +1,149 @@
+{
+  "_type": "export",
+  "__export_format": 4,
+  "__export_date": "2025-11-20T00:00:00.000Z",
+  "__export_source": "insomnia.desktop.app:v1.0.0",
+  "resources": [
+    {
+      "_id": "wrk_1",
+      "_type": "workspace",
+      "name": "Menu Backend API",
+      "scope": "collection"
+    },
+
+    {
+      "_id": "env_1",
+      "_type": "environment",
+      "parentId": "wrk_1",
+      "name": "Base Environment",
+      "data": {
+        "base_url": "http://localhost:3000"
+      }
+    },
+
+
+    {
+      "_id": "req_cat_create",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Create Category",
+      "method": "POST",
+      "url": "{{ base_url }}/category",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Beverages\"}"
+      }
+    },
+    {
+      "_id": "req_cat_get",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Get All Categories",
+      "method": "GET",
+      "url": "{{ base_url }}/category"
+    },
+    {
+      "_id": "req_cat_update",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Update Category",
+      "method": "PUT",
+      "url": "{{ base_url }}/category/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Updated Beverages\"}"
+      }
+    },
+    {
+      "_id": "req_cat_delete",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Delete Category",
+      "method": "DELETE",
+      "url": "{{ base_url }}/category/1"
+    },
+
+    {
+      "_id": "req_sub_create",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Create Subcategory",
+      "method": "POST",
+      "url": "{{ base_url }}/subcategory",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Cold Coffee\", \"price\": 120, \"is_veg\": true, \"is_available\": true, \"is_bestseller\": true, \"categoryId\": 1}"
+      }
+    },
+    {
+      "_id": "req_sub_get",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Get All Subcategories",
+      "method": "GET",
+      "url": "{{ base_url }}/subcategory"
+    },
+    {
+      "_id": "req_sub_update",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Update Subcategory",
+      "method": "PUT",
+      "url": "{{ base_url }}/subcategory/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Iced Cold Coffee\", \"price\": 150, \"is_veg\": true, \"is_available\": true, \"is_bestseller\": false, \"categoryId\": 1}"
+      }
+    },
+    {
+      "_id": "req_sub_delete",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Delete Subcategory",
+      "method": "DELETE",
+      "url": "{{ base_url }}/subcategory/1"
+    },
+
+
+    {
+      "_id": "req_addon_create",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Create Add-On",
+      "method": "POST",
+      "url": "{{ base_url }}/addon",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Extra Choco Chips\", \"price\": 30, \"subcategoryId\": 1}"
+      }
+    },
+    {
+      "_id": "req_addon_get",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Get All Add-Ons",
+      "method": "GET",
+      "url": "{{ base_url }}/addon"
+    },
+    {
+      "_id": "req_addon_update",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Update Add-On",
+      "method": "PUT",
+      "url": "{{ base_url }}/addon/1",
+      "body": {
+        "mimeType": "application/json",
+        "text": "{\"name\": \"Double Choco Chips\", \"price\": 40, \"subcategoryId\": 1}"
+      }
+    },
+    {
+      "_id": "req_addon_delete",
+      "_type": "request",
+      "parentId": "wrk_1",
+      "name": "Delete Add-On",
+      "method": "DELETE",
+      "url": "{{ base_url }}/addon/1"
+    }
+  ]
+}

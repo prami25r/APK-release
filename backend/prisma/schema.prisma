@@ -1,0 +1,42 @@
+generator client {
+  provider = "prisma-client-js"
+}
+
+datasource db {
+  provider = "mysql"
+  url      = env("DATABASE_URL")
+}
+
+model Category {
+  category_id   Int           @id @default(autoincrement())
+  name          String        @db.VarChar(120)
+
+  subcategories SubCategory[]
+}
+
+model SubCategory {
+  subcategory_id Int      @id @default(autoincrement())
+  name           String   @db.VarChar(120)
+  price          Decimal  @db.Decimal(8, 2)
+  is_veg         Boolean
+  is_available   Boolean  @default(true)
+  is_bestseller  Boolean  @default(false)
+
+  categoryId     Int
+  category       Category @relation(fields: [categoryId], references: [category_id], onDelete: Cascade)
+
+  addOns         AddOn[]
+
+  @@index([categoryId])
+}
+
+model AddOn {
+  addon_id       Int      @id @default(autoincrement())
+  name           String   @db.VarChar(120)
+  price          Decimal  @db.Decimal(8, 2)
+
+  subcategoryId  Int
+  subcategory    SubCategory @relation(fields: [subcategoryId], references: [subcategory_id], onDelete: Cascade)
+
+  @@index([subcategoryId])
+}

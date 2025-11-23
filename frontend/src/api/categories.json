@@ -1,0 +1,13 @@
+[
+  { "category_id": 1, "name": "Breakfast" },
+  { "category_id": 2, "name": "Lunch" },
+  { "category_id": 3, "name": "Dinner" },
+  { "category_id": 4, "name": "Snacks" },
+  { "category_id": 5, "name": "Beverages" },
+  { "category_id": 6, "name": "South Indian" },
+  { "category_id": 7, "name": "North Indian" },
+  { "category_id": 8, "name": "Chinese" },
+  { "category_id": 9, "name": "Desserts" },
+  { "category_id": 10, "name": "Fast Food" }
+
+]

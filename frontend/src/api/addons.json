@@ -1,0 +1,91 @@
+[
+  { "addon_id": 1, "name": "Extra Chutney", "price": 10, "subcategoryId": 1 },
+  { "addon_id": 2, "name": "Extra Sambar", "price": 15, "subcategoryId": 1 },
+
+  { "addon_id": 3, "name": "Extra Vada", "price": 20, "subcategoryId": 2 },
+  { "addon_id": 4, "name": "Extra Chutney", "price": 10, "subcategoryId": 2 },
+
+  { "addon_id": 5, "name": "Extra Bhaji", "price": 15, "subcategoryId": 3 },
+  { "addon_id": 6, "name": "Papad", "price": 10, "subcategoryId": 3 },
+
+  { "addon_id": 7, "name": "Extra Curry", "price": 20, "subcategoryId": 4 },
+  { "addon_id": 8, "name": "Pickle", "price": 5, "subcategoryId": 4 },
+
+  { "addon_id": 9, "name": "Extra Chicken", "price": 40, "subcategoryId": 5 },
+  { "addon_id": 10, "name": "Extra Gravy", "price": 15, "subcategoryId": 5 },
+
+  { "addon_id": 11, "name": "Curd", "price": 10, "subcategoryId": 6 },
+  { "addon_id": 12, "name": "Fryums", "price": 10, "subcategoryId": 6 },
+
+  { "addon_id": 13, "name": "Extra Curry", "price": 20, "subcategoryId": 7 },
+  { "addon_id": 14, "name": "Pickle", "price": 5, "subcategoryId": 7 },
+
+  { "addon_id": 15, "name": "Extra Chicken", "price": 40, "subcategoryId": 8 },
+  { "addon_id": 16, "name": "Extra Ghee", "price": 20, "subcategoryId": 8 },
+
+  { "addon_id": 17, "name": "Kurma", "price": 20, "subcategoryId": 9 },
+  { "addon_id": 18, "name": "Extra Parotta", "price": 20, "subcategoryId": 9 },
+
+  { "addon_id": 19, "name": "Chutney", "price": 10, "subcategoryId": 10 },
+  { "addon_id": 20, "name": "Sauce", "price": 10, "subcategoryId": 10 },
+
+  { "addon_id": 21, "name": "Cheese Dip", "price": 20, "subcategoryId": 11 },
+  { "addon_id": 22, "name": "Mayo", "price": 15, "subcategoryId": 11 },
+
+  { "addon_id": 23, "name": "Extra Cutlet", "price": 20, "subcategoryId": 12 },
+  { "addon_id": 24, "name": "Mint Chutney", "price": 10, "subcategoryId": 12 },
+
+  { "addon_id": 25, "name": "Cream", "price": 15, "subcategoryId": 13 },
+  { "addon_id": 26, "name": "Choco Syrup", "price": 20, "subcategoryId": 13 },
+
+  { "addon_id": 27, "name": "Extra Ice", "price": 5, "subcategoryId": 14 },
+  { "addon_id": 28, "name": "Mint", "price": 5, "subcategoryId": 14 },
+
+  { "addon_id": 29, "name": "Ginger", "price": 5, "subcategoryId": 15 },
+  { "addon_id": 30, "name": "Extra Milk", "price": 10, "subcategoryId": 15 },
+
+  { "addon_id": 31, "name": "Extra Chutney", "price": 10, "subcategoryId": 16 },
+  { "addon_id": 32, "name": "Extra Sambar", "price": 15, "subcategoryId": 16 },
+
+  { "addon_id": 33, "name": "Pepper", "price": 5, "subcategoryId": 17 },
+  { "addon_id": 34, "name": "Ghee", "price": 10, "subcategoryId": 17 },
+
+  { "addon_id": 35, "name": "Chutney", "price": 10, "subcategoryId": 18 },
+  { "addon_id": 36, "name": "Sambar", "price": 15, "subcategoryId": 18 },
+
+  { "addon_id": 37, "name": "Butter Nan", "price": 25, "subcategoryId": 19 },
+  { "addon_id": 38, "name": "Extra Gravy", "price": 15, "subcategoryId": 19 },
+
+  { "addon_id": 39, "name": "Extra Rajma", "price": 20, "subcategoryId": 20 },
+  { "addon_id": 40, "name": "Curd", "price": 10, "subcategoryId": 20 },
+
+  { "addon_id": 41, "name": "Butter", "price": 15, "subcategoryId": 21 },
+  { "addon_id": 42, "name": "Pickle", "price": 5, "subcategoryId": 21 },
+
+  { "addon_id": 43, "name": "Extra Noodles", "price": 20, "subcategoryId": 22 },
+  { "addon_id": 44, "name": "Sauce", "price": 10, "subcategoryId": 22 },
+
+  { "addon_id": 45, "name": "Extra Chicken", "price": 40, "subcategoryId": 23 },
+  { "addon_id": 46, "name": "Egg", "price": 10, "subcategoryId": 23 },
+
+  { "addon_id": 47, "name": "Extra Fry", "price": 15, "subcategoryId": 24 },
+  { "addon_id": 48, "name": "Sauce", "price": 10, "subcategoryId": 24 },
+
+  { "addon_id": 49, "name": "Extra Jamun", "price": 20, "subcategoryId": 25 },
+  { "addon_id": 50, "name": "Rabdi", "price": 25, "subcategoryId": 25 },
+
+  { "addon_id": 51, "name": "Chocolate Sauce", "price": 20, "subcategoryId": 26 },
+  { "addon_id": 52, "name": "Nuts", "price": 20, "subcategoryId": 26 },
+
+  { "addon_id": 53, "name": "Ice Cream Scoop", "price": 30, "subcategoryId": 27 },
+  { "addon_id": 54, "name": "Chocolate Chips", "price": 15, "subcategoryId": 27 },
+
+  { "addon_id": 55, "name": "Cheese", "price": 20, "subcategoryId": 28 },
+  { "addon_id": 56, "name": "Extra Patty", "price": 30, "subcategoryId": 28 },
+
+  { "addon_id": 57, "name": "Extra Cheese", "price": 25, "subcategoryId": 29 },
+  { "addon_id": 58, "name": "Oregano", "price": 5, "subcategoryId": 29 },
+
+  { "addon_id": 59, "name": "Extra Filling", "price": 20, "subcategoryId": 30 },
+  { "addon_id": 60, "name": "Cheese", "price": 20, "subcategoryId": 30 }
+]
